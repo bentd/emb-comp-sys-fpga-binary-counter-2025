@@ -1,0 +1,608 @@
+22:14:44 INFO  : Registering command handlers for SDK TCF services
+22:14:44 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\bentd\Documents\EEL4730\Labs\lab2\lab2.sdk\temp_xsdb_launch_script.tcl
+22:14:47 INFO  : XSCT server has started successfully.
+22:14:47 INFO  : Successfully done setting XSCT server connection channel  
+22:14:51 INFO  : Successfully done setting SDK workspace  
+22:14:51 INFO  : Processing command line option -hwspec C:/Users/bentd/Documents/EEL4730/Labs/lab2/lab2.sdk/system_wrapper.hdf.
+22:27:51 WARN  : Given IPC port value is invalid. Using default port 2350
+22:27:51 WARN  : Given XMD timeout value is invalid. Using default value of 50000
+22:27:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:27:54 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:27:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:27:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:27:56 ERROR : Unexpected error while launching program.
+com.xilinx.sdk.targetmanager.TMException: 
+    Unknown Error Occured
+    Cable is not powered-on
+
+	at com.xilinx.sdk.targetmanager.internal.TM.connectToProcessor(TM.java:478)
+	at com.xilinx.sdk.debug.core.XilinxAppLaunchConfigurationDelegate.runTargetSetup(XilinxAppLaunchConfigurationDelegate.java:503)
+	at com.xilinx.sdk.debug.core.XilinxAppLaunchConfigurationDelegate.runApplication(XilinxAppLaunchConfigurationDelegate.java:616)
+	at com.xilinx.sdk.debug.core.XilinxAppLaunchConfigurationDelegate.launch(XilinxAppLaunchConfigurationDelegate.java:309)
+	at com.xilinx.sdk.debug.ui.XilinxAppLaunchDelegateWrapper.launch(XilinxAppLaunchDelegateWrapper.java:31)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:885)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:739)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1039)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$8.run(DebugUIPlugin.java:1256)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:55)
+22:29:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:27 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:27 INFO  : ps7_init is completed.
+22:29:27 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:27 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:27 INFO  : Processor reset is completed for ps7_cortexa9_0
+22:29:27 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:27 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:29:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:40 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:40 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:40 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:40 INFO  : ps7_init is completed.
+22:31:40 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:40 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:40 INFO  : Processor reset is completed for ps7_cortexa9_0
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:31:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:18 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:18 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:18 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:18 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:18 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 INFO  : Processor reset is completed for ps7_cortexa9_0
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:20 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:41:52 ERROR : Unexpected error while parsing XMD response ?: com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: invalid number or unquoted string near 
+23:51:00 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\bentd\Documents\EEL4730\Labs\lab3\lab3.sdk\temp_xsdb_launch_script.tcl
+23:51:02 INFO  : XSCT server has started successfully.
+23:51:02 INFO  : Successfully done setting XSCT server connection channel  
+23:51:04 INFO  : Successfully done setting SDK workspace  
+23:51:11 INFO  : Registering command handlers for SDK TCF services
+23:51:11 INFO  : Processing command line option -hwspec C:/Users/bentd/Documents/EEL4730/Labs/lab3/lab3.sdk/system_wrapper.hdf.
+00:02:24 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+00:02:25 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+00:02:27 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab3/lab3.sdk/system_wrapper_hw_platform_1/system_wrapper.bit"
+00:02:45 WARN  : Given IPC port value is invalid. Using default port 2350
+00:02:45 WARN  : Given XMD timeout value is invalid. Using default value of 50000
+00:02:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:49 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:49 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:49 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:49 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:49 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:49 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:49 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:50 INFO  : ps7_init is completed.
+00:02:50 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:50 INFO  : ps7_post_config is completed.
+00:02:50 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:50 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:50 INFO  : Processor reset is completed for ps7_cortexa9_0
+00:02:50 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:50 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:50 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:50 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:51 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:02:51 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:56:37 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:56:37 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+00:56:37 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+18:20:06 ERROR : Unexpected error while parsing XMD response ?: com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: invalid number or unquoted string near 
+03:04:33 INFO  : Registering command handlers for SDK TCF services
+03:04:33 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\bentd\Documents\EEL4730\Labs\lab5\lab5.sdk\temp_xsdb_launch_script.tcl
+03:04:37 INFO  : XSCT server has started successfully.
+03:04:37 INFO  : Successfully done setting XSCT server connection channel  
+03:04:40 INFO  : Successfully done setting SDK workspace  
+03:04:40 INFO  : Processing command line option -hwspec C:/Users/bentd/Documents/EEL4730/Labs/lab5/lab5.sdk/system_wrapper.hdf.
+21:50:48 INFO  : No changes in MSS file content so not generating sources.
+22:13:30 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:13:31 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+22:13:33 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab5/lab5.sdk/system_wrapper_hw_platform_2/system_wrapper.bit"
+22:13:49 WARN  : Given IPC port value is invalid. Using default port 2350
+22:13:49 WARN  : Given XMD timeout value is invalid. Using default value of 50000
+22:13:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:13:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:13:59 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:00 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:00 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:00 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:00 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:00 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:00 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:01 INFO  : ps7_init is completed.
+22:14:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:01 INFO  : ps7_post_config is completed.
+22:14:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:01 INFO  : Processor reset is completed for ps7_cortexa9_0
+22:14:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:02 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:14:51 INFO  : Inferring section assignments and sizes from elf file: C:\Users\bentd\Documents\EEL4730\Labs\lab5\lab5.sdk\lab5\Debug\lab5.elf
+22:16:02 INFO  : Successfully generated C:\Users\bentd\Documents\EEL4730\Labs\lab5\lab5.sdk\lab5\src\lscript.ld.
+22:16:02 INFO  : Applying linker script to all configurations of project lab5.
+22:16:02 INFO  : Setting rebuild state to true for all configurations of project lab5.
+22:18:58 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:18:58 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+22:19:00 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:00 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 INFO  : Processor reset is completed for ps7_cortexa9_0
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:19:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:21:01 INFO  : Inferring section assignments and sizes from elf file: C:\Users\bentd\Documents\EEL4730\Labs\lab5\lab5.sdk\lab5\Debug\lab5.elf
+22:21:17 INFO  : Inferring section assignments and sizes from elf file: C:\Users\bentd\Documents\EEL4730\Labs\lab5\lab5.sdk\lab5\Debug\lab5.elf
+22:25:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:25:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:25:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+22:26:09 ERROR : Unexpected error while parsing XMD response ?: com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: invalid number or unquoted string near 
+01:56:55 INFO  : Registering command handlers for SDK TCF services
+01:56:56 INFO  : Launching XSCT server: xsct.bat -interactive C:\Users\bentd\Documents\EEL4730\Labs\lab6\lab6.sdk\temp_xsdb_launch_script.tcl
+01:56:59 INFO  : XSCT server has started successfully.
+01:56:59 INFO  : Successfully done setting XSCT server connection channel  
+01:57:02 INFO  : Successfully done setting SDK workspace  
+01:57:02 INFO  : Processing command line option -hwspec C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper.hdf.
+03:43:56 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+03:43:56 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+03:43:58 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper_hw_platform_3/system_wrapper.bit"
+03:44:17 WARN  : Given IPC port value is invalid. Using default port 2350
+03:44:17 WARN  : Given XMD timeout value is invalid. Using default value of 50000
+03:44:20 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:20 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:23 INFO  : ps7_init is completed.
+03:44:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:23 INFO  : ps7_post_config is completed.
+03:44:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:24 INFO  : Processor reset is completed for ps7_cortexa9_0
+03:44:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:44:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:01 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:06 INFO  : ps7_init is completed.
+03:45:06 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:06 INFO  : ps7_post_config is completed.
+03:45:06 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:06 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:06 INFO  : Processor reset is completed for ps7_cortexa9_0
+03:45:06 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:06 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:06 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:07 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:07 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:07 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:45:57 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+03:45:58 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+03:46:00 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper_hw_platform_3/system_wrapper.bit"
+03:46:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:15 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:15 INFO  : ps7_init is completed.
+03:46:15 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:15 INFO  : ps7_post_config is completed.
+03:46:15 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:15 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:15 INFO  : Processor reset is completed for ps7_cortexa9_0
+03:46:15 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:16 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:16 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:16 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:16 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:46:16 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:06 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+03:52:06 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+03:52:08 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper_hw_platform_3/system_wrapper.bit"
+03:52:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:23 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+03:52:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:25 INFO  : Processor reset is completed for ps7_cortexa9_0
+03:52:25 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:25 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:25 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:25 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:25 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:52:25 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:05 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:50 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:53 INFO  : ps7_init is completed.
+03:55:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:53 INFO  : ps7_post_config is completed.
+03:55:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:53 INFO  : Processor reset is completed for ps7_cortexa9_0
+03:55:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+03:55:55 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:00:30 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+04:00:30 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+04:00:33 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper_hw_platform_3/system_wrapper.bit"
+04:01:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:01:44 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:01:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:01:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:01:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:01:56 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:01:58 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:23:09 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:23:09 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:23:10 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:23:10 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:23:10 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:23:11 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:23:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:35 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:35 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:38 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:54 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:54 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:24:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:57 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:24:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:24:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:36 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+04:25:36 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+04:25:38 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper_hw_platform_3/system_wrapper.bit"
+04:25:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:45 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:25:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:25:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:26 INFO  : Time out for XMD transaction is 60000
+If you want to increase the timeout value, goto Windows-> Preferences -> Xilinx SDK -> XMD Startup
+04:26:26 ERROR : Timeout occured while waiting to get reply for command "targets 64"
+04:26:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:35 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+04:26:35 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+04:26:37 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper_hw_platform_3/system_wrapper.bit"
+04:26:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:44 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:26:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:26:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:49 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:49 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:27:51 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:51 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:51 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:51 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:51 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:52 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:27:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:27:52 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:31 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:31 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:28:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:33 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:28:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:34 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:34 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:34 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:28:34 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:46:35 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:46:35 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:46:36 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:46:36 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:46:36 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:46:36 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:46:36 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:46:36 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:46:36 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:46:38 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:53 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:48:53 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:48:55 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:52:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:52:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:52:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:52:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:52:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:11 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+04:53:11 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+04:53:13 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper_hw_platform_3/system_wrapper.bit"
+04:53:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:20 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:20 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:20 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:53:20 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:53:21 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:08 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:08 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:54:10 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:10 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:10 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:10 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:54:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:54 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:54 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+04:54:55 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:55 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:56 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+04:54:56 INFO  : Processor reset is completed for ps7_cortexa9_0
+04:54:57 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:03:31 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+05:03:31 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351AD68F0A" && level==0} -index 1' command is executed.
+05:03:33 INFO  : FPGA configured successfully with bitstream "C:/Users/bentd/Documents/EEL4730/Labs/lab6/lab6.sdk/system_wrapper_hw_platform_3/system_wrapper.bit"
+05:03:42 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:03:42 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:03:42 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:03:42 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:03:42 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:23 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:04:23 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:04:25 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:27 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:27 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:27 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:31 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:31 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:31 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:31 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:31 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:31 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:31 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:32 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:06:32 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:06:33 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:07 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:08 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:08 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:08 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:08 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:12 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:13 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:14:13 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:14:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:35 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:35 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:35 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:35 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:35 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:43 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:43 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:43 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:43 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:43 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:43 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:44 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:37:44 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:37:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:46 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:38:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:38:47 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:21 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:21 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:21 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:21 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:21 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:29 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:39:29 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:39:30 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:40:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:40:14 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+05:40:20 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:40:20 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+05:40:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:40:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:40:22 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:40:22 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:40:24 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:41:26 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:41:26 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+05:41:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:41:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:41:28 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:41:28 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:41:29 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:43:35 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:43:35 INFO  : ps7_cortexa9_0 Processor is in use. Please stop existing Run or Debug sessions before launching.
+05:43:37 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:43:37 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:43:37 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:43:38 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:43:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:19 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:39 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:40 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:40 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:40 INFO  : Processor reset is completed for ps7_cortexa9_0
+05:44:40 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+05:44:41 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:00:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:00:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:00:45 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:00:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:00:46 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:13 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:13 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:13 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:14 INFO  : Processor reset is completed for ps7_cortexa9_0
+06:01:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:14 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:15 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
+06:01:15 WARN  : Given XMD transaction timeout value is invalid. Using default value of 60000 milli seconds
